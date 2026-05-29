@@ -1,0 +1,36 @@
+{
+  "name": "streamvault-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@streamvault/types": "workspace:*",
+    "@streamvault/utils": "workspace:*",
+    "@tanstack/react-query": "^5.37.1",
+    "axios": "^1.6.8",
+    "framer-motion": "^11.1.9",
+    "hls.js": "^1.5.8",
+    "lucide-react": "^0.379.0",
+    "next": "^15.0.0-canary.104",
+    "react": "^19.0.0-rc-d55c4e16-20240909",
+    "react-dom": "^19.0.0-rc-d55c4e16-20240909",
+    "recharts": "^2.12.7",
+    "socket.io-client": "^4.7.5",
+    "sonner": "^1.4.41",
+    "tailwind-merge": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.3",
+    "typescript": "^5.4.5"
+  }
+}
